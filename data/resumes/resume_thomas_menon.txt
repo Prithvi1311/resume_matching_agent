@@ -1,0 +1,28 @@
+Thomas Menon
+Senior Frontend Developer
+Pune | thomas.menon@example.com | +91 90000 62294
+
+PROFILE
+Frontend Developer with 5+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Angular, Next.js, Redux, Jest, React, CSS, GraphQL, JavaScript, TypeScript
+
+WORK EXPERIENCE
+
+Senior Frontend Developer | Marlow Analytics | Dec 2024 - Present
+- Built customer-facing dashboards in React used by 20k monthly users
+- Wrote modular JavaScript widgets embedded on 40 partner sites
+- Created a responsive CSS component library adopted by 8 teams
+- Moved marketing pages to Next.js with server rendering, raising organic traffic by 50%
+- Maintained an Angular claims portal handling 40k requests a day
+
+Junior Frontend Developer | Kitewire Media | Jul 2021 - Nov 2024
+- Wrote modular JavaScript widgets embedded on 85 partner sites
+- Created a responsive CSS component library adopted by 5 teams
+- Introduced TypeScript across 8 front-end repositories, reducing runtime errors by 20%
+- Exposed a GraphQL gateway that replaced 8 separate endpoints
+- Raised unit test coverage from 40% to 89% with Jest
+
+EDUCATION
+B.Sc. in Computer Science, University of Pune, 2021

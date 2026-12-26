@@ -1,0 +1,23 @@
+Karan Desai
+Data Analyst
+Hyderabad | karan.desai@example.com | +91 90000 34591
+
+PROFILE
+Data Analyst with 3+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+SQL, Statistics, Tableau, Power BI
+
+WORK EXPERIENCE
+
+Data Analyst | Quillon Tech | 06/2025 - Present
+- Wrote SQL for weekly revenue and retention reporting
+- Published Tableau dashboards used by 20 managers
+- Built Power BI reports for sales leadership
+
+Junior Data Analyst | Orbitra Software | 07/2023 - 05/2025
+- Wrote SQL for weekly revenue and retention reporting
+- Published Tableau dashboards used by 85 managers
+
+EDUCATION
+B.E. in Electronics, Osmania University, 2023

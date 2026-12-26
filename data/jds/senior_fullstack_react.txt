@@ -1,0 +1,19 @@
+Job Title: Senior Full Stack Developer (React)
+Location: Bangalore (hybrid)
+
+About the role
+You will build customer-facing products end to end with a small product team.
+
+Requirements
+- 5+ years of professional experience
+- Strong hands-on experience with React
+- Backend development in Node.js
+- TypeScript
+- Experience designing REST APIs
+- PostgreSQL or MySQL
+
+Nice to have
+- AWS or GCP
+- Docker
+- GraphQL
+- Bachelor's degree in Computer Science or a related field

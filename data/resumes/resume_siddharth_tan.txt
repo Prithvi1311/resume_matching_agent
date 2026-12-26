@@ -1,0 +1,22 @@
+Siddharth Tan
+Frontend Developer
+Bangalore | siddharth.tan@example.com | +91 90000 61856
+
+PROFILE
+Frontend Developer with 0+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Redux, GraphQL, CSS, Next.js, TypeScript, React, JavaScript, Angular
+
+WORK EXPERIENCE
+
+Frontend Developer | Summit Payments | Mar 2026 - Present
+- Built customer-facing dashboards in React used by 35k monthly users
+- Wrote modular JavaScript widgets embedded on 85 partner sites
+- Created a responsive CSS component library adopted by 3 teams
+- Introduced TypeScript across 7 front-end repositories, reducing runtime errors by 50%
+- Moved marketing pages to Next.js with server rendering, raising organic traffic by 20%
+- Exposed a GraphQL gateway that replaced 4 separate endpoints
+
+EDUCATION
+B.E. in Computer Science, University of Pune, 2026

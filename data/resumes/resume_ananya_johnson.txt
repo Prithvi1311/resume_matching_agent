@@ -1,0 +1,25 @@
+Ananya Johnson
+Full Stack Developer
+Delhi | ananya.johnson@example.com | +91 90000 92129
+
+SUMMARY
+Full Stack Developer with 2+ years of experience delivering production software.
+
+SKILLS
+Redis, JavaScript, PostgreSQL, GitHub Actions, React, REST APIs, GraphQL, Next.js, Node.js, TypeScript, AWS
+
+EXPERIENCE
+
+Full Stack Developer | Swiftlane Logistics | 09/2024 - Present
+- Led migration of a legacy jQuery app to React, cutting page load time by 45%
+- Designed Node.js services processing 35k orders per day
+- Wrote modular JavaScript widgets embedded on 20 partner sites
+- Designed and documented REST APIs consumed by 7 client applications
+- Optimised PostgreSQL queries and indexes, cutting report time by 30%
+- Set up GitHub Actions workflows that cut release time by 20%
+- Exposed a GraphQL gateway that replaced 4 separate endpoints
+- Added Redis caching that reduced database load by 55%
+- Reduced AWS spend by 55% through right-sizing
+
+EDUCATION
+B.E. in Electronics, University of Mumbai, 2024

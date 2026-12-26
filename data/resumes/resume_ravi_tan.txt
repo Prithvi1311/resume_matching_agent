@@ -1,0 +1,24 @@
+Ravi Tan
+Python Backend Developer
+Pune | ravi.tan@example.com | +91 90000 76179
+
+SUMMARY
+Python Backend Developer with 4+ years of experience delivering production software.
+
+SKILLS
+Django, Redis, Docker, Python, PostgreSQL, AWS, REST APIs
+
+EXPERIENCE
+
+Python Backend Developer | Quillon Tech | Aug 2023 - Present
+- Automated reporting jobs in Python, saving 20 hours a month
+- Developed a Django application for subscription management with 20k users
+- Optimised PostgreSQL queries and indexes, cutting report time by 40%
+
+Junior Python Backend Developer | Marlow Analytics | Jan 2022 - Jul 2023
+- Automated reporting jobs in Python, saving 40 hours a month
+- Developed a Django application for subscription management with 60k users
+- Containerised applications with Docker for consistent environments
+
+EDUCATION
+B.E. in Computer Science, University of Mumbai, 2022

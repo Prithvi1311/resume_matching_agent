@@ -1,0 +1,23 @@
+Grace Hegde
+Java Backend Developer
+Bangalore | grace.hegde@example.com | +91 90000 19356
+
+SUMMARY
+Java Backend Developer with 1+ years of experience delivering production software.
+
+SKILLS
+Docker, Spring Boot, Kafka, AWS, Microservices, Java, Hibernate, MySQL, React, Kubernetes
+
+EXPERIENCE
+
+Java Backend Developer | Pinegrove Health | Apr 2025 - Present
+- Developed Java services for a payments platform handling 12k transactions daily
+- Built Spring Boot microservices with 99.9% uptime for the billing domain
+- Split a monolith into 4 microservices with independent deployments
+- Administered MySQL schemas for 8 production applications
+- Deployed workloads on AWS using ECS, S3 and Lambda
+- Tuned Hibernate mappings and queries, reducing response time by 20%
+- Built customer-facing dashboards in React used by 60k monthly users
+
+EDUCATION
+B.E. in Electronics, Osmania University, 2025

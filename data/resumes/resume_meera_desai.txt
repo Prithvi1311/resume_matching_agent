@@ -1,0 +1,26 @@
+Meera Desai
+Data Analyst
+Kochi | meera.desai@example.com | +91 90000 21665
+
+PROFILE
+Data Analyst with 3+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Power BI, SQL, Python, Tableau, Statistics, Pandas
+
+WORK EXPERIENCE
+
+Data Analyst | Harbor Fintech | Sep 2025 - Present
+- Wrote SQL for weekly revenue and retention reporting
+- Published Tableau dashboards used by 85 managers
+- Wrote Python services for internal data processing
+- Built Power BI reports for sales leadership
+
+Junior Data Analyst | Veridian Retail | Jul 2023 - Aug 2025
+- Wrote SQL for weekly revenue and retention reporting
+- Published Tableau dashboards used by 35 managers
+- Wrote Python services for internal data processing
+- Cleaned and analysed 120M rows with Pandas
+
+EDUCATION
+B.E. in Electronics, Anna University, 2023

@@ -1,0 +1,29 @@
+Farhan Agarwal
+Full Stack Developer
+Chennai | farhan.agarwal@example.com | +91 90000 14147
+
+SUMMARY
+Full Stack Developer with 2+ years of experience delivering production software.
+
+SKILLS
+Docker, AWS, Next.js, REST APIs, Node.js, JavaScript, Redis, React, GraphQL
+
+EXPERIENCE
+
+Full Stack Developer | Northwind Labs | Nov 2025 - Present
+- Built customer-facing dashboards in React used by 40k monthly users
+- Designed Node.js services processing 85k orders per day
+- Wrote modular JavaScript widgets embedded on 120 partner sites
+- Deployed workloads on AWS using ECS, S3 and Lambda
+- Containerised applications with Docker for consistent environments
+
+Junior Full Stack Developer | Harbor Fintech | May 2024 - Oct 2025
+- Led migration of a legacy jQuery app to React, cutting page load time by 20%
+- Built Node.js backend endpoints for a real-time notifications feature
+- Wrote modular JavaScript widgets embedded on 120 partner sites
+- Designed and documented REST APIs consumed by 9 client applications
+- Moved marketing pages to Next.js with server rendering, raising organic traffic by 55%
+- Exposed a GraphQL gateway that replaced 7 separate endpoints
+
+EDUCATION
+B.E. in Computer Science, Visvesvaraya Technological University, 2024

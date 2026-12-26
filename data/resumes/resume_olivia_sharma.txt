@@ -1,0 +1,26 @@
+Olivia Sharma
+Full Stack Developer
+Pune | olivia.sharma@example.com | +91 90000 63788
+
+PROFILE
+Full Stack Developer with 4+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Redis, Node.js, MongoDB, JavaScript, REST APIs, Next.js, PostgreSQL, GitHub Actions, React
+
+WORK EXPERIENCE
+
+Full Stack Developer | Pinegrove Health | 06/2024 - Present
+- Led migration of a legacy jQuery app to React, cutting page load time by 20%
+- Wrote modular JavaScript widgets embedded on 60 partner sites
+- Modelled product catalogue data in MongoDB with 85k documents
+
+Junior Full Stack Developer | Cobalt Ridge | 03/2022 - 05/2024
+- Led migration of a legacy jQuery app to React, cutting page load time by 50%
+- Designed Node.js services processing 120k orders per day
+- Wrote modular JavaScript widgets embedded on 85 partner sites
+- Designed and documented REST APIs consumed by 4 client applications
+- Set up GitHub Actions workflows that cut release time by 55%
+
+EDUCATION
+B.E. in Electronics, Delhi Technological University, 2022

@@ -1,0 +1,30 @@
+Ravi Khan
+Senior Data Analyst
+Hyderabad | ravi.khan@example.com | +91 90000 98912
+
+SUMMARY
+Data Analyst with 6+ years of experience delivering production software.
+
+SKILLS
+Power BI, Tableau, Pandas, Python, Statistics, SQL
+
+EXPERIENCE
+
+Senior Data Analyst | Kitewire Media | Aug 2024 - Present
+- Wrote SQL for weekly revenue and retention reporting
+- Applied statistics to design and read A/B tests
+- Built Power BI reports for sales leadership
+
+Data Analyst | Summit Payments | Feb 2022 - Jul 2024
+- Wrote SQL for weekly revenue and retention reporting
+- Published Tableau dashboards used by 120 managers
+- Applied statistics to design and read A/B tests
+- Wrote Python services for internal data processing
+
+Junior Data Analyst | Northwind Labs | Dec 2019 - Jan 2022
+- Wrote SQL for weekly revenue and retention reporting
+- Published Tableau dashboards used by 60 managers
+- Applied statistics to design and read A/B tests
+
+EDUCATION
+M.Tech in Computer Science, University of Mumbai, 2020

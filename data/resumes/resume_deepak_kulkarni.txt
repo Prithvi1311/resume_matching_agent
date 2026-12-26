@@ -1,0 +1,27 @@
+Deepak Kulkarni
+Frontend Developer
+Delhi | deepak.kulkarni@example.com | +91 90000 67948
+
+SUMMARY
+Frontend Developer with 2+ years of experience delivering production software.
+
+SKILLS
+TypeScript, Angular, Redux, Cypress, CSS, React, JavaScript
+
+EXPERIENCE
+
+Frontend Developer | Tessera Cloud | Apr 2025 - Present
+- Built customer-facing dashboards in React used by 20k monthly users
+- Wrote modular JavaScript widgets embedded on 120 partner sites
+- Created a responsive CSS component library adopted by 3 teams
+- Managed complex client state with Redux for a multi-step checkout flow
+
+Junior Frontend Developer | Bluepeak Systems | Mar 2024 - Mar 2025
+- Built customer-facing dashboards in React used by 35k monthly users
+- Wrote modular JavaScript widgets embedded on 60 partner sites
+- Created a responsive CSS component library adopted by 3 teams
+- Introduced TypeScript across 5 front-end repositories, reducing runtime errors by 45%
+- Maintained an Angular claims portal handling 12k requests a day
+
+EDUCATION
+Master of Computer Applications, University of Pune, 2024

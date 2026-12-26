@@ -1,0 +1,22 @@
+Emma Jain
+Data Engineer
+Kochi | emma.jain@example.com | +91 90000 11642
+
+PROFILE
+Data Engineer with 1+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+dbt, SQL, Spark, Airflow, ETL, Python, GCP, Snowflake
+
+WORK EXPERIENCE
+
+Data Engineer | Kitewire Media | Oct 2025 - Present
+- Automated reporting jobs in Python, saving 120 hours a month
+- Wrote SQL for weekly revenue and retention reporting
+- Processed 40TB of daily events with Spark
+- Scheduled 12 Airflow workflows feeding the warehouse
+- Built ETL jobs that load data from 3 source systems
+- Designed Snowflake marts for finance and product teams
+
+EDUCATION
+M.Tech in Computer Science, Delhi Technological University, 2025

@@ -1,0 +1,25 @@
+Shreya Sharma
+Machine Learning Engineer
+Remote | shreya.sharma@example.com | +91 90000 44561
+
+SUMMARY
+Machine Learning Engineer with 2+ years of experience delivering production software.
+
+SKILLS
+TensorFlow, Python, Pandas, PyTorch, Machine Learning, MLflow, LangChain
+
+EXPERIENCE
+
+Machine Learning Engineer | Tessera Cloud | Mar 2025 - Present
+- Automated reporting jobs in Python, saving 20 hours a month
+- Fine-tuned PyTorch transformer models for text classification
+- Built TensorFlow image models for defect detection
+
+Junior Machine Learning Engineer | Kitewire Media | Jan 2024 - Feb 2025
+- Automated reporting jobs in Python, saving 60 hours a month
+- Trained machine learning models for churn prediction, improving recall by 50%
+- Fine-tuned PyTorch transformer models for text classification
+- Cleaned and analysed 60M rows with Pandas
+
+EDUCATION
+B.Sc. in Computer Science, University of Pune, 2024

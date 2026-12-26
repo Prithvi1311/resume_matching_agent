@@ -1,0 +1,13 @@
+Job Title: QA Automation Engineer
+Location: Pune
+
+Required skills
+- Minimum 3 years of experience in software testing
+- Selenium
+- Java or Python
+- API testing with Postman
+
+Preferred
+- Cypress or Playwright
+- Jenkins
+- JMeter

@@ -1,0 +1,20 @@
+Usha Thomas
+Python Backend Developer
+Pune | usha.thomas@example.com | +91 90000 68396
+
+SUMMARY
+Python Backend Developer with 0+ years of experience delivering production software.
+
+SKILLS
+PostgreSQL, Python, FastAPI, Kafka, GCP, Django
+
+EXPERIENCE
+
+Python Backend Developer | Tessera Cloud | Feb 2026 - Present
+- Automated reporting jobs in Python, saving 12 hours a month
+- Developed a Django application for subscription management with 35k users
+- Optimised PostgreSQL queries and indexes, cutting report time by 45%
+- Served model predictions through FastAPI at 40 requests per second
+
+EDUCATION
+Master of Computer Applications, University of Mumbai, 2026

@@ -1,0 +1,30 @@
+Ananya Nair
+Full Stack Developer
+Delhi | ananya.nair@example.com | +91 90000 59729
+
+PROFILE
+Full Stack Developer with 3+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+PostgreSQL, MongoDB, GraphQL, React, JavaScript, Next.js, Docker, Node.js, AWS, REST APIs, TypeScript
+
+WORK EXPERIENCE
+
+Full Stack Developer | Marlow Analytics | 01/2025 - Present
+- Led migration of a legacy jQuery app to React, cutting page load time by 20%
+- Designed Node.js services processing 120k orders per day
+- Wrote modular JavaScript widgets embedded on 35 partner sites
+- Optimised PostgreSQL queries and indexes, cutting report time by 40%
+- Modelled product catalogue data in MongoDB with 12k documents
+- Containerised applications with Docker for consistent environments
+
+Junior Full Stack Developer | Lumenstack | 10/2023 - 12/2024
+- Led migration of a legacy jQuery app to React, cutting page load time by 30%
+- Designed Node.js services processing 60k orders per day
+- Wrote modular JavaScript widgets embedded on 20 partner sites
+- Designed and documented REST APIs consumed by 6 client applications
+- Deployed workloads on AWS using ECS, S3 and Lambda
+- Moved marketing pages to Next.js with server rendering, raising organic traffic by 30%
+
+EDUCATION
+M.Tech in Computer Science, University of Mumbai, 2023

@@ -1,0 +1,25 @@
+Neha Banerjee
+Mobile Developer
+Mumbai | neha.banerjee@example.com | +91 90000 20517
+
+SUMMARY
+Mobile Developer with 4+ years of experience delivering production software.
+
+SKILLS
+Android, Swift, React Native, Kotlin, iOS, REST APIs, Flutter
+
+EXPERIENCE
+
+Mobile Developer | Tessera Cloud | Nov 2024 - Present
+- Developed Kotlin features for an app with 85k installs
+- Released 8 Android apps on the Play Store
+- Shipped a React Native app to 20k users
+- Designed and documented REST APIs consumed by 9 client applications
+
+Junior Mobile Developer | Lumenstack | Sep 2022 - Oct 2024
+- Released 8 Android apps on the Play Store
+- Shipped a React Native app to 20k users
+- Maintained an iOS app rated 4.6 stars
+
+EDUCATION
+M.Tech in Computer Science, Osmania University, 2022

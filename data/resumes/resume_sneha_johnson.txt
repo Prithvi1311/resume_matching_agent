@@ -1,0 +1,33 @@
+Sneha Johnson
+Senior Full Stack Developer
+Kochi | sneha.johnson@example.com | +91 90000 51191
+
+SUMMARY
+Full Stack Developer with 6+ years of experience delivering production software.
+
+SKILLS
+PostgreSQL, React, GitHub Actions, REST APIs, Node.js, MongoDB, AWS, JavaScript, Redis, Next.js
+
+EXPERIENCE
+
+Senior Full Stack Developer | Quillon Tech | Nov 2024 - Present
+- Led migration of a legacy jQuery app to React, cutting page load time by 45%
+- Wrote modular JavaScript widgets embedded on 12 partner sites
+- Designed and documented REST APIs consumed by 3 client applications
+- Modelled product catalogue data in MongoDB with 12k documents
+
+Full Stack Developer | Marlow Analytics | Aug 2022 - Oct 2024
+- Built Node.js backend endpoints for a real-time notifications feature
+- Wrote modular JavaScript widgets embedded on 40 partner sites
+- Optimised PostgreSQL queries and indexes, cutting report time by 30%
+- Moved marketing pages to Next.js with server rendering, raising organic traffic by 35%
+
+Junior Full Stack Developer | Veridian Retail | Sep 2020 - Jul 2022
+- Built customer-facing dashboards in React used by 35k monthly users
+- Built Node.js backend endpoints for a real-time notifications feature
+- Wrote modular JavaScript widgets embedded on 35 partner sites
+- Set up GitHub Actions workflows that cut release time by 55%
+- Deployed workloads on AWS using ECS, S3 and Lambda
+
+EDUCATION
+B.E. in Computer Science, University of Mumbai, 2020

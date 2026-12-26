@@ -1,0 +1,31 @@
+Emma Rao
+Senior Machine Learning Engineer
+Delhi | emma.rao@example.com | +91 90000 12653
+
+SUMMARY
+Machine Learning Engineer with 8+ years of experience delivering production software.
+
+SKILLS
+Python, scikit-learn, LangChain, AWS, FastAPI, Docker, PyTorch, Machine Learning
+
+EXPERIENCE
+
+Senior Machine Learning Engineer | Swiftlane Logistics | 02/2024 - Present
+- Automated reporting jobs in Python, saving 35 hours a month
+- Fine-tuned PyTorch transformer models for text classification
+- Containerised applications with Docker for consistent environments
+- Orchestrated tool-calling agents with LangChain
+
+Machine Learning Engineer | Orbitra Software | 02/2021 - 01/2024
+- Trained machine learning models for churn prediction, improving recall by 15%
+- Fine-tuned PyTorch transformer models for text classification
+- Served model predictions through FastAPI at 40 requests per second
+
+Junior Machine Learning Engineer | Kitewire Media | 07/2018 - 01/2021
+- Automated reporting jobs in Python, saving 85 hours a month
+- Trained machine learning models for churn prediction, improving recall by 30%
+- Fine-tuned PyTorch transformer models for text classification
+- Deployed workloads on AWS using ECS, S3 and Lambda
+
+EDUCATION
+M.Tech in Computer Science, Osmania University, 2018

@@ -1,0 +1,28 @@
+Suresh Chandra
+Python Backend Developer
+Chennai | suresh.chandra@example.com | +91 90000 90790
+
+PROFILE
+Python Backend Developer with 3+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+FastAPI, Redis, REST APIs, Python, PostgreSQL, Django, Flask, Kafka, GCP
+
+WORK EXPERIENCE
+
+Python Backend Developer | Marlow Analytics | 05/2025 - Present
+- Wrote Python services for internal data processing
+- Developed a Django application for subscription management with 60k users
+- Optimised PostgreSQL queries and indexes, cutting report time by 40%
+- Added Redis caching that reduced database load by 20%
+- Streamed events through Kafka between 8 services
+
+Junior Python Backend Developer | Lumenstack | 02/2023 - 04/2025
+- Wrote Python services for internal data processing
+- Developed a Django application for subscription management with 35k users
+- Optimised PostgreSQL queries and indexes, cutting report time by 35%
+- Designed and documented REST APIs consumed by 8 client applications
+- Created Flask services for document processing
+
+EDUCATION
+B.Sc. in Computer Science, Osmania University, 2023

@@ -1,0 +1,33 @@
+Tanvi Tan
+Senior Machine Learning Engineer
+Chennai | tanvi.tan@example.com | +91 90000 75903
+
+SUMMARY
+Machine Learning Engineer with 11+ years of experience delivering production software.
+
+SKILLS
+AWS, TensorFlow, Pandas, NLP, Python, LangChain, Machine Learning, MLflow, PyTorch
+
+EXPERIENCE
+
+Senior Machine Learning Engineer | Lumenstack | Mar 2023 - Present
+- Automated reporting jobs in Python, saving 120 hours a month
+- Trained machine learning models for churn prediction, improving recall by 30%
+- Fine-tuned PyTorch transformer models for text classification
+- Cleaned and analysed 60M rows with Pandas
+- Orchestrated tool-calling agents with LangChain
+
+Machine Learning Engineer | Harbor Fintech | Apr 2019 - Feb 2023
+- Trained machine learning models for churn prediction, improving recall by 30%
+- Fine-tuned PyTorch transformer models for text classification
+- Delivered NLP pipelines for ticket routing with 93% accuracy
+- Deployed workloads on AWS using ECS, S3 and Lambda
+
+Junior Machine Learning Engineer | Orbitra Software | Nov 2015 - Mar 2019
+- Wrote Python services for internal data processing
+- Trained machine learning models for churn prediction, improving recall by 55%
+- Fine-tuned PyTorch transformer models for text classification
+- Built TensorFlow image models for defect detection
+
+EDUCATION
+Master of Computer Applications, University of Mumbai, 2015

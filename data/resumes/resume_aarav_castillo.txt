@@ -1,0 +1,21 @@
+Aarav Castillo
+Mobile Developer
+Chennai | aarav.castillo@example.com | +91 90000 26406
+
+SUMMARY
+Mobile Developer with 1+ years of experience delivering production software.
+
+SKILLS
+Android, React Native, REST APIs, iOS, Flutter, Kotlin, Swift
+
+EXPERIENCE
+
+Mobile Developer | Lumenstack | 10/2025 - Present
+- Developed Kotlin features for an app with 120k installs
+- Released 8 Android apps on the Play Store
+- Shipped a React Native app to 12k users
+- Built Swift modules for an iOS banking app
+- Maintained an iOS app rated 4.6 stars
+
+EDUCATION
+Master of Computer Applications, University of Mumbai, 2025

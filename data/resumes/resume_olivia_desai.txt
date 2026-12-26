@@ -1,0 +1,30 @@
+Olivia Desai
+Java Backend Developer
+Remote | olivia.desai@example.com | +91 90000 67146
+
+PROFILE
+Java Backend Developer with 4+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Kubernetes, Java, AWS, Microservices, REST APIs, MySQL, Docker, Kafka, Spring Boot, Redis, React
+
+WORK EXPERIENCE
+
+Java Backend Developer | Veridian Retail | May 2025 - Present
+- Developed Java services for a payments platform handling 60k transactions daily
+- Built Spring Boot microservices with 99.9% uptime for the billing domain
+- Split a monolith into 7 microservices with independent deployments
+- Designed and documented REST APIs consumed by 7 client applications
+- Operated Kubernetes clusters running 40 services
+- Added Redis caching that reduced database load by 15%
+
+Junior Java Backend Developer | Fernhill Digital | Oct 2022 - Apr 2025
+- Developed Java services for a payments platform handling 20k transactions daily
+- Built Spring Boot microservices with 99.9% uptime for the billing domain
+- Split a monolith into 3 microservices with independent deployments
+- Administered MySQL schemas for 3 production applications
+- Deployed workloads on AWS using ECS, S3 and Lambda
+- Streamed events through Kafka between 6 services
+
+EDUCATION
+B.E. in Computer Science, University of Mumbai, 2022

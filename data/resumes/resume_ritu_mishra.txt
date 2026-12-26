@@ -1,0 +1,26 @@
+Ritu Mishra
+Senior QA Automation Engineer
+Pune | ritu.mishra@example.com | +91 90000 59472
+
+PROFILE
+QA Automation Engineer with 5+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Manual Testing, Postman, Jenkins, PyTest, Selenium, Java, TestNG
+
+WORK EXPERIENCE
+
+Senior QA Automation Engineer | Veridian Retail | 07/2025 - Present
+- Built a Selenium regression suite of 35 cases, reducing manual effort by 30%
+- Developed Java services for a payments platform handling 20k transactions daily
+- Validated 20 endpoints with Postman collections
+- Performed manual testing and defect triage for 5 releases
+
+Junior QA Automation Engineer | Northwind Labs | 12/2021 - 06/2025
+- Built a Selenium regression suite of 120 cases, reducing manual effort by 45%
+- Developed Java services for a payments platform handling 40k transactions daily
+- Validated 40 endpoints with Postman collections
+- Created a PyTest framework for backend checks
+
+EDUCATION
+B.E. in Electronics, Anna University, 2021

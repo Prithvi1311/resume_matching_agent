@@ -1,0 +1,25 @@
+Alex Kumar
+Python Backend Developer
+Pune | alex.kumar@example.com | +91 90000 24408
+
+SUMMARY
+Python Backend Developer with 3+ years of experience delivering production software.
+
+SKILLS
+PostgreSQL, Docker, REST APIs, AWS, Redis, Django, Python
+
+EXPERIENCE
+
+Python Backend Developer | Quillon Tech | 06/2025 - Present
+- Wrote Python services for internal data processing
+- Developed a Django application for subscription management with 20k users
+- Optimised PostgreSQL queries and indexes, cutting report time by 25%
+- Containerised applications with Docker for consistent environments
+
+Junior Python Backend Developer | Kitewire Media | 01/2023 - 05/2025
+- Wrote Python services for internal data processing
+- Developed a Django application for subscription management with 120k users
+- Designed and documented REST APIs consumed by 6 client applications
+
+EDUCATION
+B.Sc. in Computer Science, University of Pune, 2023

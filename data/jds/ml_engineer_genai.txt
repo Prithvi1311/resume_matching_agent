@@ -1,0 +1,18 @@
+Job Title: Machine Learning Engineer (GenAI)
+Location: Remote, India
+
+What you will do
+Own retrieval and agent features from prototype to production.
+
+Must have
+- 3+ years of experience in machine learning roles
+- Python
+- PyTorch or TensorFlow
+- Hands-on work with LLMs and RAG
+
+Good to have
+- LangChain
+- FastAPI
+- Docker
+- AWS
+- MLflow

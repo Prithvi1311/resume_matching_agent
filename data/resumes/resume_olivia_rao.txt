@@ -1,0 +1,28 @@
+Olivia Rao
+Java Backend Developer
+Remote | olivia.rao@example.com | +91 90000 95029
+
+SUMMARY
+Java Backend Developer with 4+ years of experience delivering production software.
+
+SKILLS
+Java, Microservices, Jenkins, Redis, REST APIs, Spring Boot, Kafka, MySQL, React
+
+EXPERIENCE
+
+Java Backend Developer | Veridian Retail | Jul 2024 - Present
+- Developed Java services for a payments platform handling 40k transactions daily
+- Built Spring Boot microservices with 99.9% uptime for the billing domain
+- Split a monolith into 5 microservices with independent deployments
+- Designed and documented REST APIs consumed by 9 client applications
+- Added Redis caching that reduced database load by 30%
+
+Junior Java Backend Developer | Northwind Labs | Aug 2022 - Jun 2024
+- Developed Java services for a payments platform handling 60k transactions daily
+- Built Spring Boot microservices with 99.9% uptime for the billing domain
+- Administered MySQL schemas for 5 production applications
+- Streamed events through Kafka between 8 services
+- Maintained Jenkins pipelines for 8 product teams
+
+EDUCATION
+B.Sc. in Computer Science, Anna University, 2022

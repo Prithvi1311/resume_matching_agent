@@ -1,0 +1,28 @@
+Varun Mishra
+Senior Full Stack Developer
+Chennai | varun.mishra@example.com | +91 90000 39929
+
+PROFILE
+Full Stack Developer with 6+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Redis, React, Node.js, REST APIs, JavaScript, GitHub Actions, TypeScript
+
+WORK EXPERIENCE
+
+Senior Full Stack Developer | Swiftlane Logistics | Oct 2024 - Present
+- Built customer-facing dashboards in React used by 120k monthly users
+- Wrote modular JavaScript widgets embedded on 120 partner sites
+- Designed and documented REST APIs consumed by 8 client applications
+
+Full Stack Developer | Fernhill Digital | Jun 2022 - Sep 2024
+- Designed Node.js services processing 35k orders per day
+- Added Redis caching that reduced database load by 45%
+
+Junior Full Stack Developer | Harbor Fintech | Jun 2020 - May 2022
+- Designed Node.js services processing 12k orders per day
+- Wrote modular JavaScript widgets embedded on 20 partner sites
+- Set up GitHub Actions workflows that cut release time by 15%
+
+EDUCATION
+B.E. in Electronics, Delhi Technological University, 2020

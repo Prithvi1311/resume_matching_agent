@@ -1,0 +1,27 @@
+Sofia Nair
+Java Backend Developer
+Chennai | sofia.nair@example.com | +91 90000 71398
+
+SUMMARY
+Java Backend Developer with 2+ years of experience delivering production software.
+
+SKILLS
+Jenkins, MySQL, Microservices, Hibernate, REST APIs, Kubernetes, Java, Spring Boot, Redis
+
+EXPERIENCE
+
+Java Backend Developer | Quillon Tech | Feb 2026 - Present
+- Developed Java services for a payments platform handling 12k transactions daily
+- Split a monolith into 3 microservices with independent deployments
+- Operated Kubernetes clusters running 35 services
+- Maintained Jenkins pipelines for 3 product teams
+
+Junior Java Backend Developer | Lumenstack | May 2024 - Jan 2026
+- Built Spring Boot microservices with 99.9% uptime for the billing domain
+- Split a monolith into 5 microservices with independent deployments
+- Administered MySQL schemas for 9 production applications
+- Tuned Hibernate mappings and queries, reducing response time by 45%
+- Added Redis caching that reduced database load by 35%
+
+EDUCATION
+B.Tech in Information Technology, University of Mumbai, 2024

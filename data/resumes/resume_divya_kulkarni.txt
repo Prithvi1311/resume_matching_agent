@@ -1,0 +1,28 @@
+Divya Kulkarni
+Senior Frontend Developer
+Chennai | divya.kulkarni@example.com | +91 90000 83879
+
+PROFILE
+Frontend Developer with 5+ years of experience delivering production software.
+
+TECHNICAL SKILLS
+Redux, Angular, CSS, Jest, Vue, TypeScript, GraphQL, React, JavaScript, Cypress
+
+WORK EXPERIENCE
+
+Senior Frontend Developer | Fernhill Digital | Jan 2025 - Present
+- Led migration of a legacy jQuery app to React, cutting page load time by 50%
+- Wrote modular JavaScript widgets embedded on 60 partner sites
+- Created a responsive CSS component library adopted by 7 teams
+- Managed complex client state with Redux for a multi-step checkout flow
+- Raised unit test coverage from 40% to 94% with Jest
+
+Junior Frontend Developer | Cobalt Ridge | Jul 2021 - Dec 2024
+- Led migration of a legacy jQuery app to React, cutting page load time by 30%
+- Wrote modular JavaScript widgets embedded on 35 partner sites
+- Created a responsive CSS component library adopted by 4 teams
+- Introduced TypeScript across 4 front-end repositories, reducing runtime errors by 20%
+- Developed an admin console in Vue for 40 internal operators
+
+EDUCATION
+B.Sc. in Computer Science, Visvesvaraya Technological University, 2021

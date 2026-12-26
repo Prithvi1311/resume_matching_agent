@@ -1,0 +1,24 @@
+Neha Agarwal
+Senior Frontend Developer
+Remote | neha.agarwal@example.com | +91 90000 26159
+
+SUMMARY
+Frontend Developer with 5+ years of experience delivering production software.
+
+SKILLS
+Vue, React, JavaScript, Redux, TypeScript, Jest, CSS
+
+EXPERIENCE
+
+Senior Frontend Developer | Orbitra Software | Feb 2024 - Present
+- Led migration of a legacy jQuery app to React, cutting page load time by 50%
+- Created a responsive CSS component library adopted by 4 teams
+- Raised unit test coverage from 40% to 95% with Jest
+
+Junior Frontend Developer | Summit Payments | Aug 2021 - Jan 2024
+- Built customer-facing dashboards in React used by 120k monthly users
+- Wrote modular JavaScript widgets embedded on 35 partner sites
+- Introduced TypeScript across 5 front-end repositories, reducing runtime errors by 55%
+
+EDUCATION
+M.Tech in Computer Science, University of Pune, 2021
